@@ -1,0 +1,99 @@
+[2026-03-11 04:31:19] [INFO] Debug mode enabled
+[2026-03-11 04:31:19] [INFO] Log level changed to INFO
+[2026-03-11 04:31:19] [INFO] System started
+[2026-03-11 04:31:19] [ERROR] This is an ERROR message (always shown)
+[2026-03-11 04:31:19] [WARN] This is a WARNING message
+[2026-03-11 04:31:19] [INFO] This is an INFO message
+[2026-03-11 04:31:19] [INFO] Processing order 1
+[2026-03-11 04:31:19] [INFO] Order 1 total: $190.000000
+[2026-03-11 04:31:19] [INFO] Order 1 processed successfully
+[2026-03-11 04:31:19] [INFO] Processing order 2
+[2026-03-11 04:31:19] [INFO] Order 2 total: $409.600000
+[2026-03-11 04:31:19] [INFO] Order 2 processed successfully
+[2026-03-11 04:31:19] [INFO] Processing order 3
+[2026-03-11 04:31:19] [INFO] Order 3 total: $117.988000
+[2026-03-11 04:31:19] [INFO] Order 3 processed successfully
+[2026-03-11 04:31:19] [INFO] Processing order 4
+[2026-03-11 04:31:19] [INFO] Order 4 total: $565.000000
+[2026-03-11 04:31:19] [INFO] Order 4 processed successfully
+[2026-03-11 04:31:19] [INFO] Processing order 5
+[2026-03-11 04:31:19] [INFO] Order 5 total: $340.300000
+[2026-03-11 04:31:19] [INFO] Order 5 processed successfully
+[2026-03-11 04:31:19] [INFO] Shipped order 1 to Alice Smith
+[2026-03-11 04:31:19] [INFO] Shipped order 3 to Carol White
+[2026-03-11 04:31:19] [INFO] Delivered order 1 to Alice Smith
+[2026-03-11 04:31:19] [INFO] Generated report: customer
+[2026-03-11 04:31:19] [INFO] Generated report: detailed
+[2026-03-11 04:31:19] [INFO] Generated report: payment
+[2026-03-11 04:31:19] [INFO] Generated report: status
+[2026-03-11 04:31:19] [INFO] Generated report: summary
+[2026-03-11 04:31:19] [ERROR] Expected error: Unknown report type: unknown
+[2026-03-11 04:31:19] [INFO] Debug mode disabled
+[2026-03-11 04:31:19] [INFO] But INFO messages still appear
+[2026-03-11 04:31:19] [INFO] System shutdown
+[2026-03-11 12:52:35] [INFO] Debug mode enabled
+[2026-03-11 12:52:35] [INFO] Log level changed to INFO
+[2026-03-11 12:52:35] [INFO] System started
+[2026-03-11 12:52:35] [ERROR] This is an ERROR message (always shown)
+[2026-03-11 12:52:35] [WARN] This is a WARNING message
+[2026-03-11 12:52:35] [INFO] This is an INFO message
+[2026-03-11 12:52:35] [INFO] Processing order 1
+[2026-03-11 12:52:35] [INFO] Order 1 total: $190.000000
+[2026-03-11 12:52:35] [INFO] Order 1 processed successfully
+[2026-03-11 12:52:35] [INFO] Processing order 2
+[2026-03-11 12:52:35] [INFO] Order 2 total: $409.600000
+[2026-03-11 12:52:35] [INFO] Order 2 processed successfully
+[2026-03-11 12:52:35] [INFO] Processing order 3
+[2026-03-11 12:52:35] [INFO] Order 3 total: $117.988000
+[2026-03-11 12:52:35] [INFO] Order 3 processed successfully
+[2026-03-11 12:52:35] [INFO] Processing order 4
+[2026-03-11 12:52:35] [INFO] Order 4 total: $565.000000
+[2026-03-11 12:52:35] [INFO] Order 4 processed successfully
+[2026-03-11 12:52:35] [INFO] Processing order 5
+[2026-03-11 12:52:35] [INFO] Order 5 total: $340.300000
+[2026-03-11 12:52:35] [INFO] Order 5 processed successfully
+[2026-03-11 12:52:35] [INFO] Shipped order 1 to Alice Smith
+[2026-03-11 12:52:35] [INFO] Shipped order 3 to Carol White
+[2026-03-11 12:52:35] [INFO] Delivered order 1 to Alice Smith
+[2026-03-11 12:52:35] [INFO] Generated report: customer
+[2026-03-11 12:52:35] [INFO] Generated report: detailed
+[2026-03-11 12:52:35] [INFO] Generated report: payment
+[2026-03-11 12:52:35] [INFO] Generated report: status
+[2026-03-11 12:52:35] [INFO] Generated report: summary
+[2026-03-11 12:52:35] [ERROR] Expected error: Unknown report type: unknown
+[2026-03-11 12:52:35] [INFO] Debug mode disabled
+[2026-03-11 12:52:35] [INFO] But INFO messages still appear
+[2026-03-11 12:52:35] [INFO] System shutdown
+[2026-03-11 13:08:44] [INFO] Debug mode enabled
+[2026-03-11 13:08:44] [INFO] Log level changed to INFO
+[2026-03-11 13:08:44] [INFO] System started
+[2026-03-11 13:08:44] [ERROR] This is an ERROR message (always shown)
+[2026-03-11 13:08:44] [WARN] This is a WARNING message
+[2026-03-11 13:08:44] [INFO] This is an INFO message
+[2026-03-11 13:08:44] [INFO] Processing order 1
+[2026-03-11 13:08:44] [INFO] Order 1 total: $190.000000
+[2026-03-11 13:08:44] [INFO] Order 1 processed successfully
+[2026-03-11 13:08:44] [INFO] Processing order 2
+[2026-03-11 13:08:44] [INFO] Order 2 total: $409.600000
+[2026-03-11 13:08:44] [INFO] Order 2 processed successfully
+[2026-03-11 13:08:44] [INFO] Processing order 3
+[2026-03-11 13:08:44] [INFO] Order 3 total: $117.988000
+[2026-03-11 13:08:44] [INFO] Order 3 processed successfully
+[2026-03-11 13:08:44] [INFO] Processing order 4
+[2026-03-11 13:08:44] [INFO] Order 4 total: $565.000000
+[2026-03-11 13:08:44] [INFO] Order 4 processed successfully
+[2026-03-11 13:08:44] [INFO] Processing order 5
+[2026-03-11 13:08:44] [INFO] Order 5 total: $340.300000
+[2026-03-11 13:08:44] [INFO] Order 5 processed successfully
+[2026-03-11 13:08:44] [INFO] Shipped order 1 to Alice Smith
+[2026-03-11 13:08:44] [INFO] Shipped order 3 to Carol White
+[2026-03-11 13:08:44] [INFO] Delivered order 1 to Alice Smith
+[2026-03-11 13:08:44] [INFO] Generated report: customer
+[2026-03-11 13:08:44] [INFO] Generated report: detailed
+[2026-03-11 13:08:44] [INFO] Generated report: payment
+[2026-03-11 13:08:44] [INFO] Generated report: status
+[2026-03-11 13:08:44] [INFO] Generated report: summary
+[2026-03-11 13:08:44] [ERROR] Expected error: Unknown report type: unknown
+[2026-03-11 13:08:44] [INFO] Debug mode disabled
+[2026-03-11 13:08:44] [INFO] But INFO messages still appear
+[2026-03-11 13:08:44] [INFO] System shutdown

@@ -1,0 +1,15 @@
+# ninja log v5
+13	24	0	clean	8c45b54705a541e8
+83	1842	7948992250288265	CMakeLab1.0/CMakeFiles/CMakeLab1.dir/src/OrderProcessor.cpp.obj	e02c97cf4cfbb3fa
+73	1463	7948992246499127	CMakeLab1.0/CMakeFiles/CMakeLab1.dir/src/PriceCalculator.cpp.obj	32120c3825aa0fc0
+59	998	7949305229168691	CMakeLab1.0/CMakeFiles/CMakeLab1.dir/src/CommandLineParser.cpp.obj	4f6933b89b39c9f
+38	1959	7948992251444726	CMakeLab1.0/CMakeFiles/CMakeLab1.dir/src/EventDispatcher.cpp.obj	5bd723cd3eeebdca
+26	1919	7948992251023781	CMakeLab1.0/CMakeFiles/CMakeLab1.dir/src/ConfigManager.cpp.obj	fb440de51a86af9b
+16	283	7954617891152090	build.ninja	f83250e5e120fc98
+60	1792	7948992249790449	CMakeLab1.0/CMakeFiles/CMakeLab1.dir/src/OrderValidator.cpp.obj	3ecaa1227200539d
+48	1977	7948992251639376	CMakeLab1.0/CMakeFiles/CMakeLab1.dir/src/Order.cpp.obj	63da5c450be4e8b1
+20	1988	7948992251763116	CMakeLab1.0/CMakeFiles/CMakeLab1.dir/src/Logger.cpp.obj	7cc3f3316575f78b
+100	2082	7948992252690245	CMakeLab1.0/CMakeFiles/CMakeLab1.dir/src/ReportFactory.cpp.obj	24528ceabddc379e
+92	2089	7948992252768001	CMakeLab1.0/CMakeFiles/CMakeLab1.dir/src/Report.cpp.obj	6908e63f1ed4c695
+50	1124	7949305230386571	CMakeLab1.0/CMakeFiles/CMakeLab1.dir/CMakeLab1.cpp.obj	3064a59e16da2016
+1124	1382	7949305232444018	CMakeLab1.0/CMakeLab1.exe	7a085b989133d999
